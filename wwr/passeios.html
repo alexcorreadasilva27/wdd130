@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passeios - Água Brava Rafting</title>
+    <meta name="description"
+      content="Conheça os passeios de rafting da Água Brava Rafting: rotas para famílias, aventuras de meio dia e expedições radicais com guias certificados.">
+    <meta name="author" content="Alex C da Silva">
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="imagens/agua-brava.png" alt="Logo Água Brava Rafting">
+        <nav>
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html" class="ativo">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Requisito 1: Chamada para ação direcionando para contato.html -->
+        <section class="passeios-cta-banner">
+            <div class="cta-conteudo">
+                <h1>Nossos Passeios de Rafting</h1>
+                <p>Escolha a intensidade ideal para o seu grupo e garanta sua vaga com a nossa
+                    equipe.
+                    Tem dúvidas sobre datas, transporte ou condições do rio?</p>
+            </div>
+            <a href="contato.html" class="btn-contato-cta">Fale Conosco Agora</a>
+        </section>
+
+        <!-- Requisito 2 e 4: Três descrições detalhadas com fotos em layout CSS Grid -->
+        <section class="passeios-detalhes-grid">
+            <article class="card-passeio">
+                <img src="imagens/vista-do-canion-no-rio.jpg"
+                  alt="Passeio familiar pelo Cânion das Águas">
+                <div class="card-passeio-corpo">
+                    <h2>Trilha das Águas Calmas</h2>
+                    <p class="meta-passeio"><strong>Nível:</strong> Classe II (Iniciante) •
+                        <strong>Duração:</strong> 2h
+                    </p>
+                    <p>Perfeito para famílias, crianças a partir de 8 anos e quem está remando pela
+                        primeira vez. O trajeto percorre trechos cênicos cercados por paredões
+                        verdes e
+                        pequenas ondas divertidas, com parada para banho em águas tranquilas.</p>
+                </div>
+            </article>
+
+            <article class="card-passeio">
+                <img src="imagens/descida-corredeiras.jpg"
+                  alt="Descida em corredeiras intermediárias">
+                <div class="card-passeio-corpo">
+                    <h2>Corredeira do Trovão</h2>
+                    <p class="meta-passeio"><strong>Nível:</strong> Classe III (Intermediário) •
+                        <strong>Duração:</strong> 3h30
+                    </p>
+                    <p>O queridinho dos aventureiros! Combina sequências contínuas de corredeiras
+                        ágeis, quedas suaves e trechos técnicos onde o trabalho em equipe faz toda a
+                        diferença. Inclui lanche de trilha e registro fotográfico do grupo.</p>
+                </div>
+            </article>
+
+            <article class="card-passeio">
+                <img src="imagens/bote-passando-por-onda.jpg"
+                  alt="Bote atravessando onda forte em corredeira radical">
+                <div class="card-passeio-corpo">
+                    <h2>Expedição Fúria do Rio</h2>
+                    <p class="meta-passeio"><strong>Nível:</strong> Classe IV+ (Avançado) •
+                        <strong>Duração:</strong> 5h
+                    </p>
+                    <p>Uma descida intensa pelos trechos mais rápidos e desafiadores do rio, com
+                        ondas
+                        altas, desníveis marcantes e adrenalina constante. Recomendado para quem já
+                        possui experiência anterior e busca emoção máxima com apoio de caiaque de
+                        segurança.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Requisito 3: Tabela descrevendo todos os passeios disponíveis -->
+        <section class="tabela-passeios-secao">
+            <h2>Comparativo de Passeios Disponíveis</h2>
+            <div class="tabela-responsiva">
+                <table class="tabela-passeios">
+                    <thead>
+                        <tr>
+                            <th>Passeio</th>
+                            <th>Dificuldade</th>
+                            <th>Duração</th>
+                            <th>Idade Mín.</th>
+                            <th>Inclui</th>
+                            <th>Valor por Pessoa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Trilha das Águas Calmas</strong></td>
+                            <td>Classe II</td>
+                            <td>2 horas</td>
+                            <td>8 anos</td>
+                            <td>Colete, capacete, remo e guia</td>
+                            <td>R$ 140,00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Corredeira do Trovão</strong></td>
+                            <td>Classe III</td>
+                            <td>3h30</td>
+                            <td>12 anos</td>
+                            <td>Equipamento completo, guia e lanche</td>
+                            <td>R$ 210,00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Expedição Fúria do Rio</strong></td>
+                            <td>Classe IV+</td>
+                            <td>5 horas</td>
+                            <td>16 anos</td>
+                            <td>Equipamento avançado, guia, resgate e lanche</td>
+                            <td>R$ 320,00</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Aventura de Fim de Semana</strong></td>
+                            <td>Classe II – III</td>
+                            <td>Dia inteiro (7h)</td>
+                            <td>12 anos</td>
+                            <td>Duas descidas, almoço e fotos digitais</td>
+                            <td>R$ 390,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026, Água Brava Rafting, Alex C da Silva</p>
+        <nav class="redes-sociais">
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.svg" alt="Ícone do Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin.svg" alt="Ícone do Linkedin">
+            </a>
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.svg" alt="Ícone do Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>

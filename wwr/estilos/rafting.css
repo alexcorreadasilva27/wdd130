@@ -52,7 +52,7 @@ header nav {
 
 header nav a {
     background-color: var(--cor-branca);
-    color: var(--cor-destaque2);
+    color: var(--cor-destaque1);
     text-decoration: none;
     font-weight: bold;
     font-size: 0.9rem;
@@ -61,7 +61,7 @@ header nav a {
 }
 
 header nav a:hover,
-header nav a {
+header nav a.ativo {
     background-color: var(--cor-destaque2);
     color: var(--cor-destaque1);
 }
@@ -70,6 +70,11 @@ h1,
 h2 {
     font-family: var(--fonte-titulo);
     text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 14px;
 }
 
 h2 {
@@ -82,46 +87,72 @@ section {
     padding: 16px;
 }
 
-.hero {
-    position: relative;
+/* --- SOBRE NÓS (WIREFRAME) --- */
+.sobre-topo {
+    background-color: var(--cor-branca);
+    border: 2px solid var(--cor-destaque1);
 }
 
-.hero img {
+.apresentacao-box {
+    display: grid;
+    grid-template-columns: 1fr 160px;
+    align-items: center;
+    gap: 20px;
+    padding: 14px;
+    border: 1px solid var(--cor-destaque1);
+    background-color: var(--cor-secundaria);
+}
+
+.apresentacao-box p {
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.apresentacao-box img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
     display: block;
+    border: 1px solid var(--cor-destaque1);
+}
+
+.historia-secao {
+    background-color: var(--cor-destaque2);
+    border: 2px solid var(--cor-destaque1);
+}
+
+.historia-grid {
+    display: grid;
+    grid-template-columns: 1fr 180px 1fr;
+    align-items: center;
+    gap: 16px;
+}
+
+.historia-grid p {
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+.historia-grid img {
     width: 100%;
-    height: auto;
+    height: 130px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--cor-destaque1);
 }
 
-.hero h1 {
-    position: absolute;
-    top: 20px;
-    width: 100%;
-    padding-inline: 16px;
-    background-color: var(--cor-fundo-hero);
-    color: var(--cor-branca);
-}
-
-.hero article {
-    position: absolute;
-    bottom: 20px;
-    left: 20px;
-    right: 20%;
-    padding: 16px;
-    background-color: var(--cor-fundo-hero);
-    color: var(--cor-branca);
-}
-
-.hero article img {
-    float: right;
-    width: 120px;
-    margin-left: 16px;
-}
-
+/* Galeria padrão (3 colunas) e variação de 5 colunas do wireframe */
 .galeria {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 12px;
     text-align: center;
+    background-color: var(--cor-branca);
+    border: 2px solid var(--cor-destaque1);
+}
+
+.galeria.aventura-5col {
+    grid-template-columns: repeat(5, 1fr);
 }
 
 .galeria h2 {
@@ -130,16 +161,20 @@ section {
 
 .galeria figure img {
     width: 100%;
-    height: auto;
+    height: 110px;
+    object-fit: cover;
     display: block;
+    border: 1px solid var(--cor-destaque1);
 }
 
 .galeria figcaption {
     margin-top: 6px;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
+    font-weight: bold;
     color: var(--cor-destaque1);
 }
 
+/* --- PÁGINA FALE CONOSCO --- */
 .info-empresa {
     text-align: center;
     padding-bottom: 0;
@@ -247,6 +282,326 @@ section {
     border: 1px solid var(--cor-destaque1);
 }
 
+/* =========================================
+   ESTILOS DA PÁGINA INICIAL (index.html)
+   ========================================= */
+
+.hero-home {
+    position: relative;
+    padding: 0;
+    border: 2px solid var(--cor-destaque1);
+    overflow: hidden;
+}
+
+.hero-home img {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 82%;
+    background-color: var(--cor-fundo-hero);
+    color: var(--cor-branca);
+    text-align: center;
+    padding: 24px 20px;
+    border: 2px solid var(--cor-destaque2);
+    border-radius: 6px;
+}
+
+.hero-overlay h1 {
+    font-size: 2.1rem;
+    margin-bottom: 10px;
+    color: var(--cor-branca);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.hero-overlay p {
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--cor-destaque2);
+    color: var(--cor-destaque1);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 12px 24px;
+    border: 2px solid var(--cor-destaque1);
+    border-radius: 4px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn-cta:hover {
+    background-color: var(--cor-branca);
+    transform: translateY(-2px);
+}
+
+/* Grid Principal da Home (2 colunas assimétricas) */
+.home-ofertas-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 20px;
+    padding: 0;
+    align-items: stretch;
+}
+
+.oferta-card {
+    grid-column: 1 / 2;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    background-color: var(--cor-branca);
+    border: 2px solid var(--cor-destaque1);
+    overflow: hidden;
+}
+
+.oferta-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 170px;
+    object-fit: cover;
+    display: block;
+    border-right: 2px solid var(--cor-destaque1);
+}
+
+.oferta-texto {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.oferta-texto h2 {
+    text-align: left;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.oferta-texto p {
+    font-size: 0.92rem;
+    line-height: 1.45;
+}
+
+/* Bloco da Newsletter ocupando a coluna da direita */
+.newsletter-box {
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+    background-color: var(--cor-destaque2);
+    border: 2px solid var(--cor-destaque1);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.newsletter-box h2 {
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+}
+
+.newsletter-box > p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-bottom: 14px;
+    text-align: center;
+}
+
+.form-newsletter-home {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-newsletter-home label {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.form-newsletter-home input {
+    padding: 9px;
+    border: 1px solid var(--cor-destaque1);
+    border-radius: 4px;
+    background-color: var(--cor-branca);
+    font-family: var(--fonte-body);
+}
+
+.form-newsletter-home button {
+    margin-top: 6px;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    border: none;
+    padding: 11px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-newsletter-home button:hover {
+    background-color: var(--cor-destaque1);
+}
+
+.cta-secundario {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--cor-destaque1);
+    text-align: center;
+}
+
+.cta-secundario p {
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+}
+
+.cta-secundario a {
+    color: var(--cor-primaria);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.cta-secundario a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   ESTILOS DA PÁGINA PASSEIOS (passeios.html)
+   ========================================= */
+
+.passeios-cta-banner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    border: 2px solid var(--cor-destaque1);
+    padding: 20px 24px;
+}
+
+.cta-conteudo h1 {
+    text-align: left;
+    color: var(--cor-destaque2);
+    font-size: 1.9rem;
+    margin-bottom: 6px;
+}
+
+.cta-conteudo p {
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.btn-contato-cta {
+    display: inline-block;
+    background-color: var(--cor-destaque2);
+    color: var(--cor-destaque1);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 12px 20px;
+    border: 2px solid var(--cor-destaque1);
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.btn-contato-cta:hover {
+    background-color: var(--cor-branca);
+}
+
+/* Grid de 3 colunas para os cards detalhados */
+.passeios-detalhes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 0;
+}
+
+.card-passeio {
+    background-color: var(--cor-branca);
+    border: 2px solid var(--cor-destaque1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.card-passeio img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 2px solid var(--cor-destaque1);
+}
+
+.card-passeio-corpo {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.card-passeio-corpo h2 {
+    text-align: left;
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
+
+.meta-passeio {
+    font-size: 0.82rem;
+    color: var(--cor-primaria);
+    background-color: var(--cor-secundaria);
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+
+.card-passeio-corpo p:last-child {
+    font-size: 0.9rem;
+    line-height: 1.45;
+}
+
+/* Tabela de Passeios */
+.tabela-passeios-secao {
+    background-color: var(--cor-branca);
+    border: 2px solid var(--cor-destaque1);
+}
+
+.tabela-responsiva {
+    overflow-x: auto;
+}
+
+.tabela-passeios {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.tabela-passeios thead {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+}
+
+.tabela-passeios th,
+.tabela-passeios td {
+    padding: 10px 12px;
+    border: 1px solid var(--cor-destaque1);
+    text-align: left;
+}
+
+.tabela-passeios tbody tr:nth-child(even) {
+    background-color: var(--cor-secundaria);
+}
+
+.tabela-passeios tbody tr:hover {
+    background-color: var(--cor-destaque2);
+}
+
+/* --- FOOTER --- */
 footer {
     display: grid;
     grid-template-columns: 1fr auto;

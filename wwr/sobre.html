@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre Nós - Água Brava Rafting</title>
     <meta name="description"
-      content="uma página sobre Rafting, contendo fotos, sobre nós, redes sociais, passeios e fale conosco">
+        content="uma página sobre Rafting, contendo fotos, sobre nós, redes sociais, passeios e fale conosco">
     <meta name="author" content="Alex C da Silva">
     <link rel="stylesheet" href="estilos/rafting.css">
 </head>
@@ -15,29 +15,39 @@
     <header>
         <img src="imagens/agua-brava.png" alt="Agua Brava de Rafting">
         <nav>
-            <a href="/index.html">Página Inicial</a>
-            <a href="sobre.html">Sobre Nós</a>
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html" class="ativo">Sobre Nós</a>
             <a href="passeios.html">Passeios</a>
             <a href="contato.html">Fale Conosco</a>
         </nav>
     </header>
+
     <main>
-        <div class="hero">
-            <img src="imagens/rafting-hero.jpg" alt="Rafting Banner">
+        <section class="sobre-topo">
             <h1>Água Brava Rafting</h1>
-            <article>
+            <article class="apresentacao-box">
+                <p>Venha se divertir conosco com a máxima segurança e com equipamentos de última
+                    geração, em altas ondas e nos melhores rios do país. Nossos guias certificados
+                    acompanham cada descida para garantir adrenalina e tranquilidade do início ao fim.</p>
                 <img src="imagens/rafting_pessoas_felizes.jpg"
-                  alt="Pessoas felizes praticando Rafting">
-                <p>Venha se divertir com conosco com a máxima segurança e com equipamentos de ultima
-                    geração, em altas ondas e nos melhores rios do país.</p>
+                    alt="Pessoas felizes praticando Rafting">
             </article>
-        </div>
-        <section>
-            <h2>História</h2>
-            <p>Criada há 20 anos atrás, a Água Brava Rafting está para seu divertimento e toda a
-                adrenalina, nas água mais bravas do país.</p>
         </section>
-        <section class="galeria">
+
+        <section class="historia-secao">
+            <h2>História</h2>
+            <div class="historia-grid">
+                <p>Criada há 20 anos atrás, a Água Brava Rafting nasceu da paixão pelos rios
+                    selvagens e pela aventura ao ar livre. Desde o primeiro bote inflado, o objetivo
+                    sempre foi conectar iniciantes e aventureiros às águas mais bravas do país.</p>
+                <img src="imagens/rafting-hero.jpg" alt="Rafting nas corredeiras">
+                <p>Com o passar dos anos, ampliamos nossas rotas, investimos em resgate e
+                    segurança fluvial e formamos uma equipe experiente. Hoje somos referência em
+                    passeios emocionantes, sem nunca abrir mão do respeito à natureza.</p>
+            </div>
+        </section>
+
+        <section class="galeria aventura-5col">
             <h2>A aventura está te esperando!</h2>
             <figure>
                 <img src="imagens/descida-corredeiras.jpg" alt="Descida nas corredeiras">
@@ -57,11 +67,12 @@
             </figure>
             <figure>
                 <img src="imagens/comemorando-final-passeio.jpg"
-                  alt="Grupo comemorando ao final do passeio">
+                    alt="Grupo comemorando ao final do passeio">
                 <figcaption>Chegada Triunfal</figcaption>
             </figure>
         </section>
     </main>
+
     <footer>
         <p>© 2026, Água Brava Rafting, Alex C da Silva</p>
         <nav class="redes-sociais">
@@ -72,11 +83,10 @@
                 <img src="imagens/linkedin.svg" alt="Ícone do Linkedin">
             </a>
             <a href="https://instagram.com">
-                <img src="imagens/instagram.svg" alt="Ícone do instagram">
+                <img src="imagens/instagram.svg" alt="Ícone do Instagram">
             </a>
         </nav>
     </footer>
-
 </body>
 
 </html>

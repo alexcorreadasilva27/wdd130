@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial - Água Brava Rafting</title>
+    <meta name="description"
+        content="Bem-vindo à Água Brava Rafting. Viva aventuras inesquecíveis nas corredeiras com guias certificados e equipamentos de ponta.">
+    <meta name="author" content="Alex C da Silva">
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="imagens/agua-brava.png" alt="Logo Água Brava Rafting">
+        <nav>
+            <a href="index.html" class="ativo">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Requisito 3 e 5: Imagem hero largura total + título absoluto + CTA para passeios.html -->
+        <section class="hero-home">
+            <img src="imagens/rafting-hero.jpg" alt="Bote de rafting descendo corredeiras emocionantes">
+            <div class="hero-overlay">
+                <h1>Desafie as Corredeiras com a Água Brava</h1>
+                <p>Adrenalina, natureza exuberante e segurança total para toda a família.</p>
+                <a href="passeios.html" class="btn-cta">Explorar Nossos Passeios</a>
+            </div>
+        </section>
+
+        <!-- Requisito 6 e 7: Layout CSS Grid multi-colunas com imagens e ofertas -->
+        <section class="home-ofertas-grid">
+            <div class="oferta-card">
+                <img src="imagens/descida-corredeiras.jpg" alt="Aventura nas corredeiras">
+                <div class="oferta-texto">
+                    <h2>Aventura Sob Medida</h2>
+                    <p>Oferecemos roteiros desde descidas tranquilas para iniciantes e famílias até
+                        corredeiras nível IV para quem busca adrenalina máxima.</p>
+                </div>
+            </div>
+
+            <div class="oferta-card">
+                <img src="imagens/equipe-remando-junta.jpg" alt="Guias especializados e equipamentos">
+                <div class="oferta-texto">
+                    <h2>Segurança em Primeiro Lugar</h2>
+                    <p>Todos os passeios contam com instrução prévia, equipamentos certificados de
+                        última geração e acompanhamento de guias experientes.</p>
+                </div>
+            </div>
+
+            <!-- Requisito 4 e 5: Bloco lateral integrado ao grid com Newsletter e segundo CTA -->
+            <aside class="newsletter-box">
+                <h2>Receba Novidades e Ofertas</h2>
+                <p>Inscreva-se na nossa newsletter para saber das próximas expedições, condições dos
+                    rios e descontos exclusivos para grupos.</p>
+                <form action="#" method="post" class="form-newsletter-home">
+                    <label for="nome-news">Seu Nome</label>
+                    <input type="text" id="nome-news" name="nome" placeholder="Ex: João Silva" required>
+
+                    <label for="email-news">Seu E-mail</label>
+                    <input type="email" id="email-news" name="email" placeholder="seuemail@exemplo.com" required>
+
+                    <button type="submit">Quero Receber Novidades!</button>
+                </form>
+                <div class="cta-secundario">
+                    <p>Pronto para remar?</p>
+                    <a href="passeios.html">Ver Datas e Pacotes →</a>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026, Água Brava Rafting, Alex C da Silva</p>
+        <nav class="redes-sociais">
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.svg" alt="Ícone do Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin.svg" alt="Ícone do Linkedin">
+            </a>
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.svg" alt="Ícone do Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
